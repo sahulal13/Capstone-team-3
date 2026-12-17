@@ -3,6 +3,13 @@ public class model {
     private String name;
     private String contact;
 
+    public model(int id, String name, String contact) {
+        this.id = id;
+        this.name = name;
+        this.contact = contact;
+    }
+
+
     public int getId() {
         return id;
     }
@@ -25,5 +32,15 @@ public class model {
 
     public void setContact(String contact) {
         this.contact = contact;
+    }
+
+
+    @java.lang.Override
+    public java.lang.String toString() {
+        return "model{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", contact='" + contact + '\'' +
+                '}';
     }
 }
